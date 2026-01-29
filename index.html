@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Active Listening Test</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 👤 Creator Credit -->
+<div class="creator-credit">
+  <div>Created by: Gia</div>
+  <div>IG: gimnza</div>
+</div>
+
+<!-- 🎧 Floating Stickers -->
+<div class="floating-stickers">
+  <span>🎧</span>
+  <span>🎤</span>
+  <span>👂</span>
+  <span>🗣️</span>
+  <span>🔊</span>
+  <span>🎶</span>
+  <span>🧠</span>
+  <span>💬</span>
+  <span>👂</span>
+</div>
+
+<!-- 🧊 GLASS TITLE -->
+<div class="title-glass">
+  <h1>🎧 Active Listening Test</h1>
+  <p>Train your ears. Focus your mind.</p>
+</div>
+
+<!-- 🎮 STAGE BUTTONS -->
+<div class="stage-buttons">
+  <button id="easyBtn" onclick="startStage('easy')" class="stage-btn easy active">
+  Easy
+  </button>
+
+  <button id="averageBtn" class="stage-btn average locked" disabled>
+    🔒 Average
+  </button>
+
+  <button id="hardBtn" class="stage-btn hard locked" disabled>
+    🔒 Hard
+  </button>
+</div>
+
+<!-- 📢 Instruction Modal -->
+<div id="instructionModal" class="modal hidden">
+  <div class="modal-content glass">
+    <h2>📢 Instructions</h2>
+    <p>Listen carefully to each audio. You can only play it once.</p>
+    <p id="timeLimitText"></p>
+    <button id="startBtn" onclick="closeModal()" class="hidden">
+     Start
+    </button>
+  </div>
+</div>
+
+<!-- 🎮 Quiz Area -->
+<div id="quiz" class="hidden glass quiz-float">
+  <h2 id="stageTitle"></h2>
+
+  <audio id="audio" controls></audio>
+  <p id="audioLimit"></p>
+
+  <div class="progress-bar">
+    <div id="progressFill"></div>
+  </div>
+  <p id="progressText"></p>
+
+  <div id="timerContainer">
+  <svg id="timerSvg" width="160" height="160">
+    <circle
+      cx="80"
+      cy="80"
+      r="70"
+      class="timer-bg"
+    />
+    <circle
+      cx="80"
+      cy="80"
+      r="70"
+      class="timer-progress"
+      id="timerCircle"
+    />
+  </svg>
+  <div id="timerNumber">10</div>
+</div>
+
+  <div class="question-layout">
+
+  <div id="questionBox" class="question-card"></div>
+
+</div>
+
+</div>
+
+  <button id="restartStageBtn" class="stage-btn hidden">
+  🔁 Restart Stage
+</button>
+
+<!-- 🏆 Score -->
+<div id="scoreBox" class="hidden glass quiz-float">
+  <p id="scoreText"></p>
+</div>
+
+<button id="resultBtn" class="stage-btn hidden">
+  See the Results
+</button>
+
+<p id="loadingText" class="hidden">Loading results...</p>
+
+<button id="retakeBtn" class="stage-btn hidden">
+  🔁 Retake the Test
+</button>
+
+<!-- 🙂☹️ Answer Feedback Image (Overlay) -->
+<div id="answerFeedback" class="answer-feedback hidden">
+  <img id="feedbackImg" src="" alt="feedback">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
